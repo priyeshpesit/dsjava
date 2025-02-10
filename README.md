@@ -1,11 +1,11 @@
 
 ## Array
 
-- [x] [Two Sum](https://leetcode.com/problems/two-sum/)
-- [x] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
-- [x] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
-- [x] [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
-- [x] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
+- [x] [Two Sum](https://leetcode.com/problems/two-sum/)   [DONE]
+- [x] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) [DONE]
+- [x] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) 
+- [x] [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) [DONE]
+- [x] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) 
 - [x] [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
 - [x] [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 - [x] [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
@@ -124,3 +124,7 @@
 
 ## Important Link:
 [14 Patterns to Ace Any Coding Interview Question](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+
+
+Resources
+https://www.programiz.com/dsa/circular-queue
