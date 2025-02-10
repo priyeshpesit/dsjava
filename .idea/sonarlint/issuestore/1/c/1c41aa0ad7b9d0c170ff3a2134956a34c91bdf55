@@ -1,0 +1,23 @@
+
+G
+java:S1197"*Move the array designators [] to the type.(‘–µ¥8™ÒÓ¼÷/
+€
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(øôÔ×ûÿÿÿÿ8ÒÓ¼÷/
+U	java:S106"9Replace this use of System.out or System.err by a logger.(¤«ë8ÒÓ¼÷/
+v	java:S116("URename this field "MAX_TOKENS" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(á¡Šüÿÿÿÿ8ŸÒÓ¼÷/
+v	java:S116)"URename this field "ONE_SECOND" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(©×„ğùÿÿÿÿ8ŸÒÓ¼÷/
+C
+java:S1170)"!Make this final field static too.(©×„ğùÿÿÿÿ8 ÒÓ¼÷/
+N
+java:S16020",Remove useless curly braces around statement(°›µøÿÿÿÿ8£ÒÓ¼÷/
+a
+java:S16120"?Replace this lambda with method reference 'this::daemonThread'.(°›µøÿÿÿÿ8¥ÒÓ¼÷/
+M
+java:S2446?"0"notify" may not wake up the appropriate thread.(­ÀôÉ8¬ÒÓ¼÷/
+€
+java:S2142D"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(øôÔ×ûÿÿÿÿ8°ÒÓ¼÷/
+U	java:S106S"9Replace this use of System.out or System.err by a logger.(ÆÀûı8¶ÒÓ¼÷/
+{
+java:S2293"YReplace the type specification in this constructor call with the diamond operator ("<>").(ıÃüùÿÿÿÿ8¹ÒÓ¼÷/
+D
+java:S1604"(Make this anonymous inner class a lambda(ô§ê8¼ÒÓ¼÷/

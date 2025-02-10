@@ -1,0 +1,6 @@
+
+`	java:S116
+"LRename this field "S" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Ô¼©$
+S	java:S106."9Replace this use of System.out or System.err by a logger.(ˆÁ“æúÿÿÿÿ
+S	java:S1062"9Replace this use of System.out or System.err by a logger.(ÜË‡Üÿÿÿÿÿ
+m	java:S1273"XRefactor the code in order to not assign to this loop counter from within the loop body.( ˆÑä

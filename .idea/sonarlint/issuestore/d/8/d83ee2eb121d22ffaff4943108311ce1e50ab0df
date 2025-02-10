@@ -1,0 +1,17 @@
+
+L
+java:S3740"/Provide the parametrized type for this generic.(« •8ÜÓ¼÷/
+U	java:S106""9Replace this use of System.out or System.err by a logger.(¡³‰–8²ÜÓ¼÷/
+T	java:S106("9Replace this use of System.out or System.err by a logger.(„°ñy8´ÜÓ¼÷/
+U	java:S106)"9Replace this use of System.out or System.err by a logger.(ÇÃ§¤8¶ÜÓ¼÷/
+Z	java:S1065"9Replace this use of System.out or System.err by a logger.(ÓÖ­èûÿÿÿÿ8ºÜÓ¼÷/
+U	java:S106:"9Replace this use of System.out or System.err by a logger.(Ððù¶8¾ÜÓ¼÷/
+Z	java:S106;"9Replace this use of System.out or System.err by a logger.(úùó•ýÿÿÿÿ8ÀÜÓ¼÷/
+{
+java:S2142S"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€8ßÜÓ¼÷/
+€
+java:S2142e"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(§’À´üÿÿÿÿ8âÜÓ¼÷/
+T
+java:S1135e"2Complete the task associated to this TODO comment.(§’À´üÿÿÿÿ8ãÜÓ¼÷/
+`
+java:S11554">Use isEmpty() to check whether the collection is empty or not.(¡³Œ’ûÿÿÿÿ8èÜÓ¼÷/

@@ -1,0 +1,27 @@
+
+€
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ÇâÞáøÿÿÿÿ8ÑØÓ¼÷/
+€
+java:S21420"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ÇâÞáøÿÿÿÿ8ØØÓ¼÷/
+Z	java:S106M"9Replace this use of System.out or System.err by a logger.(Æ»ŸÜûÿÿÿÿ8ÞØÓ¼÷/
+R
+java:S2446P"0"notify" may not wake up the appropriate thread.(óÄ£¶øÿÿÿÿ8ßØÓ¼÷/
+e
+java:S2276Q"CReplace the call to "Thread.sleep(...)" with a call to "wait(...)".(»ãßºøÿÿÿÿ8áØÓ¼÷/
+Z	java:S106a"9Replace this use of System.out or System.err by a logger.(ùÂýÐûÿÿÿÿ8åØÓ¼÷/
+R
+java:S2446c"0"notify" may not wake up the appropriate thread.(óÄ£¶øÿÿÿÿ8êØÓ¼÷/
+e
+java:S2276d"CReplace the call to "Thread.sleep(...)" with a call to "wait(...)".(»ãßºøÿÿÿÿ8êØÓ¼÷/
+O
+java:S1128"-Remove this unused import 'java.util.Vector'.(ÿŒ¸Áÿÿÿÿÿ8ìØÓ¼÷/
+Q
+java:S1128"4Remove this unused import 'java.util.logging.Level'.(…µÛ¶8ìØÓ¼÷/
+R
+java:S1128"5Remove this unused import 'java.util.logging.Logger'.(ƒ¥óš8íØÓ¼÷/
+E
+java:S1604"(Make this anonymous inner class a lambda(£Ã®ï8îØÓ¼÷/
+J
+java:S1604'"(Make this anonymous inner class a lambda(Ø¶‡€øÿÿÿÿ8îØÓ¼÷/
+`
+java:S1155\">Use isEmpty() to check whether the collection is empty or not.(†±©¬þÿÿÿÿ8îØÓ¼÷/

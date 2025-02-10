@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SDESheet" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/algoexpert-data-structures-algorithms" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/data-structures-and-algorithms-level-up-java" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/distributed-system-design" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/low-level-design-primer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/modern-java-concurrency" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/modern-java-concurrency-start" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ticket-booking-low-level-system-design" vcs="Git" />
+  </component>
+</project>

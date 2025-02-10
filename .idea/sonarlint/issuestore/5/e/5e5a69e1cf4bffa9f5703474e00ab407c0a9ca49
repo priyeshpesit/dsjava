@@ -1,0 +1,10 @@
+
+V	java:S125"<This block of commented-out lines of code should be removed.(Õ²°×üÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(®ıáëûÿÿÿÿ
+O
+java:S1854!"9Remove this useless assignment to local variable "index".(Ä¹ïá
+@
+java:S1481!"*Remove this unused "index" local variable.(Ä¹ïá
+A
+java:S1481""&Remove this unused "i" local variable.(ùó›Ìøÿÿÿÿ
+Q	java:S125&"<This block of commented-out lines of code should be removed.(•³º

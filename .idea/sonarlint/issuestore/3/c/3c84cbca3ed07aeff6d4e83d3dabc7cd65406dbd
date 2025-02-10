@@ -1,0 +1,22 @@
+
+G
+java:S1197"*Move the array designators [] to the type.(‘–µ¥8ûÓÓ¼÷/
+V	java:S8993":Do something with the "boolean" value returned by "await".(”ãÜ¶8—ÔÓ¼÷/
+U	java:S1067"9Replace this use of System.out or System.err by a logger.(ÆÀûı8˜ÔÓ¼÷/
+€
+java:S2142X"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(øôÔ×ûÿÿÿÿ8¤ÔÓ¼÷/
+J	java:S108X")Either remove or fill this block of code.(øôÔ×ûÿÿÿÿ8¨ÔÓ¼÷/
+{
+java:S2293"YReplace the type specification in this constructor call with the diamond operator ("<>").(Œë“ùÿÿÿÿ8¹ÔÓ¼÷/
+{
+java:S2293Q"YReplace the type specification in this constructor call with the diamond operator ("<>").(ıÃüùÿÿÿÿ8ºÔÓ¼÷/
+J
+java:S1604"(Make this anonymous inner class a lambda(Œë“ùÿÿÿÿ8»ÔÓ¼÷/
+E
+java:S1604T"(Make this anonymous inner class a lambda(œÜ‹¢8¼ÔÓ¼÷/
+D
+java:S1604a"(Make this anonymous inner class a lambda(ô§ê8¼ÔÓ¼÷/
+`
+java:S1155)">Use isEmpty() to check whether the collection is empty or not.(Õ‡Ü‹úÿÿÿÿ8ÀÔÓ¼÷/
+`
+java:S1155-">Use isEmpty() to check whether the collection is empty or not.(íÙêÓşÿÿÿÿ8ÀÔÓ¼÷/
